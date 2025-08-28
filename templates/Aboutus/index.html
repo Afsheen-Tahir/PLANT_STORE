@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% load static%}
+
+{% block  title %}
+About Us
+{% endblock  %}
+ 
+{% block stylesheet %}
+
+ <link rel="stylesheet" href="{% static 'Aboutus/style.css' %}">
+{% endblock  %}
+
+{% block content %}
+ <div class="container main-content my-md-5 my-3">
+        <div class="row">
+            <div class=" text-center  col-md-6 px-md-5">
+                <h1 class="fw-400 fs-2">About Us</h1>
+                <p>We are Plantora,dedicated to festering envorimental responsibality and awareness.Our mission into-aspires prayer individual and communtities to adopt friendly habits and contribute to the preservation of our plant</p>
+            </div>
+            <div class="col-12 col-md-6 text-center">
+<img class="rounded img-fluid img-zoom"  src="{% static 'Images/images.jpeg'%}" alt="servics_pic">
+            </div>
+        </div>
+
+       
+    </div>
+  <!-- //Services -->
+<div class="container Services p-3 mb-md-5">
+    <h1 class="text-center my-3">Services</h1>
+    <div class="container px-5">
+
+        <div class="row">
+            
+            <div class="col-md-4 col-12 p-3 boxex rounded mx-md-3">
+                <p class="text-center font" ><i class="fa-brands fa-pagelines green font"></i></p>
+                <h3>Eco Education</h3>
+                <p>Offering workshops and resources on susrainability</p>
+            </div>
+            <div class="col-md-3 col-12 p-3 boxex rounded mx-md-3">
+                <p class="text-center font" ><i class="fa-solid fa-tree green font"></i></p>
+                <h3>Tree Planting</h3>
+                <p>Organizing ommunity free plantaint,events</p>
+            </div>
+            <div class="col-md-4 col-12 p-3 boxex rounded mx-md-2">
+                <p class="text-center font" ><i class="fa-solid fa-people-group font green"></i></p>
+                <h3>Consulting</h3>
+                <p>Providing expert advicorcorn/nuitmental Projects</p>
+            </div>
+          
+            </div>
+          
+    </div>
+    </div>
+</div>
+
+{% endblock  %}

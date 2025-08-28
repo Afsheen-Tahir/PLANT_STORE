@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+{% load static%}
+
+{% block  title %}
+About Us
+{% endblock  %}
+ 
+{% block stylesheet %}
+
+ <link rel="stylesheet" href="{% static 'Gallery/style.css' %}">
+{% endblock  %}
+
+{% block content %}
+
+
+  <div class="container">
+    <h2 class="gallery-title">Our Plant Gallery</h2>
+    <div class="row">
+
+      <!-- Gallery Image 1 -->
+        {% if data %}
+        
+        {% for plant in data %}
+      
+       <div class="col-md-4 img-box">
+        <a class="text-black" href={% url "Detail" plant.id %}>
+       
+         <img src={{plant.images.url}} alt="Plant 1" class="gallery-img" />
+         <h4 class="mt-4  text-center"><i>{{plant.name}} </i></h4>
+         <p class="text-center fs-5"><em>Price : </em>{{plant.price}}</p>
+        </a>
+       </div>
+       {% endfor %} 
+       {%else%}
+       <p>No data is passed to gallery</p>
+       {% endif %}
+
+     
+
+      
+        {% comment %} <div class="col-md-4 img-box">
+        <img src="{% static 'Images/feey-LhcwIe3MZ1s-unsplash.jpg' %}" alt="Plant 2" class="gallery-img" />
+     <h4 class="mt-2 text-center"><i>Peace Lily </i></h4>
+      </div>
+
+      
+      <div class="col-md-4 img-box">
+        <img src="{% static 'Images/feey-NlY6jBS3taA-unsplash.jpg' %}" alt="Plant 3" class="gallery-img" />
+    <h4 class="mt-2 text-center"><i>Echeveria </i></h4>
+      </div>
+
+   
+      <div class="col-md-4 img-box">
+        <img src="{% static 'Images/feey-ULRe00f5yfM-unsplash.jpg' %}" alt="Plant 4" class="gallery-img" />
+    <h4 class="mt-2 text-center"><i>Haworthia </i></h4>
+      </div>
+
+      
+      <div class="col-md-4 img-box">
+        <img src="{% static 'Images/linh-le-Ebwp2-6BG8E-unsplash.jpg' %}" alt="Plant 5" class="gallery-img" />
+    <h4 class="mt-2 text-center"><i>Eucalyptus </i></h4>
+      </div>
+
+      
+      <div class="col-md-4 img-box">
+        <img src="{% static 'Images/stephanie-harvey-T0inbt7nRME-unsplash.jpg' %}" alt="Plant 6" class="gallery-img" />
+     <h4 class="mt-2 text-center"><i>Rosemary </i></h4>
+      </div>
+      <div class="col-md-4 img-box">
+        <img src="{% static 'Images/dima-solomin-31EROWmRYGw-unsplash.jpg' %}" alt="Plant 6" class="gallery-img" />
+      <h4 class="mt-2 text-center"><i>Chinese Evergreen </i></h4>
+      </div>
+      <div class="col-md-4 img-box">
+        <img src="{% static 'Images/sanni-sahil-ye6Tk9YTxEQ-unsplash.jpg' %}" alt="Plant 6" class="gallery-img" />
+     <h4 class="mt-2 text-center"><i>ZZ Plant
+
+ </i></h4>
+      </div>
+      <div class="col-md-4 img-box">
+        <img src="{% static 'Images/chandra-oh-u9MM5mcML2Q-unsplash.jpg' %}" alt="Plant 6" class="gallery-img" />
+     <h4 class="mt-2 text-center"><i>Areca Palm </i></h4>
+      </div>    {% endcomment %}
+
+    </div>
+  </div>
+  
+{% endblock%}

@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% load static%}
+
+{% block  title %}
+Add To Cart 
+{% endblock  %}
+ 
+{% block stylesheet %}
+
+ <link rel="stylesheet" href="{% static 'Detail/style.css' %}">
+{% endblock  %}
+
+{% block content %}
+
+
+{%if detail%}
+<div class="container mt-md-5 mt-3">
+    <div class="row">
+<div class="col-6 col-md-4 col-lg-3">
+       
+        <div class="card">
+          <img
+            src={{detail.images.url}}
+            class="card-img-top"
+            style="max-height: 300px; object-fit: cover"
+          />
+
+          <div class="card-body">
+            <h4 class="card-title">{{detail.name}}</h4>
+            <p class="card-body">
+            <strong>Price : </strong>  {{detail.price}}
+            </p>
+            <button class="btn btn-outline-success bg w-100 text-white">
+              <a> Remove</a>
+            </button>
+            <button class="btn btn-outline-success bg w-100 mt-2 text-white">
+              <a href={% url 'Detail' detail.id%}> Details</a>
+            </button>
+          </div>
+        </div>
+    
+      </div>
+    </div>
+</div>
+
+  {% comment %} <section class="plant-detail">
+    <div class="plant-image">
+      <img src={{detail.images.url}} alt="Peace Lily" />
+    </div>
+    <div class="plant-info">
+      <h2>{{detail.name}}</h2>
+      <p><strong>Common Name:</strong> {{detail.common_name}}</p>
+      <p><strong>Price:</strong> {{detail.price}}</p>
+      <p><strong>Description:</strong> {{detail.description}}</p>
+      <p><strong>Benefits:</strong>{{detail.Uses}}, Great air purifier, low-maintenance, ideal for indoor spaces</p>
+      <button class="buy-button">Add to Cart</button>
+      <button class="buy-button"><a class="p-2" href={% url 'Home'%}>Home </a></button>
+    </div>
+  </section> {% endcomment %}
+{%endif%}
+{% endblock %}

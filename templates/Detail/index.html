@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% load static%}
+
+{% block  title %}
+About Us
+{% endblock  %}
+ 
+{% block stylesheet %}
+
+ <link rel="stylesheet" href="{% static 'Detail/style.css' %}">
+{% endblock  %}
+
+{% block content %}
+
+
+{%if detail%}
+  <section class="plant-detail">
+    <div class="plant-image">
+      <img src={{detail.images.url}} alt="Peace Lily" />
+    </div>
+    <div class="plant-info">
+      <h2>{{detail.name}}</h2>
+      <p><strong>Common Name:</strong> {{detail.common_name}}</p>
+      <p><strong>Price:</strong> {{detail.price}}</p>
+      <p><strong>Description:</strong> {{detail.description}}</p>
+      <p><strong>Benefits:</strong>{{detail.Uses}}, Great air purifier, low-maintenance, ideal for indoor spaces</p>
+      <button class="buy-button"><a href={% url 'AddToCart' detail.id%}>Add to Cart</button>
+      <button class="buy-button"><a class="p-2" href={% url 'Home'%}>Home </a></button>
+    </div>
+  </section>
+{%endif%}
+{% endblock %}

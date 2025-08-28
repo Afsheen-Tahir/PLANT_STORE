@@ -1,0 +1,71 @@
+ {% extends "base.html" %} 
+ {% load static%}
+ {% block title %}
+ Contact Us {% endblock  %}
+ {% block stylesheet %}
+
+ <link rel="stylesheet" href="{% static 'Contactus/style.css' %}">
+{% endblock  %}
+{% block content %}
+
+        <div class="container text-right mt-2 mt-md-3">
+            <div class="row">
+                <div class="col-md-6 col-12 pt-2">
+                    <h1 class="fs-1">Contact </h1>
+            <p class="fs-5 mt-3 mt-md-2">
+                Address : Guldberg Town Lahore
+                 
+            </p>
+            <p class="fs-4 mt-3 mt-md-2">
+                Call Us : <a class="fs-5" href="#">03-------------</a>
+                 
+            </p>
+            <p class="fs-4 my- mt-md-2">
+                 Mail Us : <a class="fs-5" href="#">afsheen tahir0011</a>
+            </p>
+                </div>
+                <div class="col-md-6 col-12">
+<div >
+            <img src="{% static 'Images/kara-eads-EbLX7oRo4vI-unsplash.jpg' %}" class="img-fluid image-zoom">
+        </div>
+                </div>
+            </div>
+            
+        </div>
+        
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 col-12">
+<form>
+  <div class="form-group mt-2 mt-md-5">
+    <label for="Email">Email Address &nbsp; (Required)</label>
+    <input required type="email" class="form-control mt-1" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Enter email">
+   
+  </div>
+  <div class="form-group mt-3">
+    <label for="password">Password &nbsp; (Required) </label>
+    <input required type="password" class="form-control mt-1" id="exampleInputPassword1" placeholder="Password">
+  </div>
+  <div class="form-group mt-3">
+    
+    <label class="form-label" for="exampleCheck1">Your Message (Required) </label>
+        <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+  </div>
+  <button type="submit" class="btn bg w-100 text-white my-3 moveover">Submit</button>
+</form>
+                </div>
+                <div class="col-md-6 col-12 text-center mt-2 mt-md-5">
+<p class="mt-4 ">
+    Wanna Start a new Project or microProject with <span class="green">Plantoro?</span>
+</p>
+<p>A partnership? <br> Or simple ,a question? </p>
+<p class="mt-2">Don't Hesitate and write to us!</p>
+<h4 class="green">The Plantoro Team</h4>
+                </div>
+            </div>
+      
+        </div>
+    </div>
+
+    
+{% endblock  %}

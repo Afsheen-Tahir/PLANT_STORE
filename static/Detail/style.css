@@ -1,0 +1,62 @@
+/* Detail page layout */
+.plant-detail {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 40px;
+  gap: 40px;
+  background-color: #fefefe;
+}
+
+.plant-image img {
+  max-width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.plant-info {
+  max-width: 500px;
+}
+
+.plant-info h2 {
+  font-size: 2rem;
+  color: #14532d;
+}
+
+.plant-info p {
+  margin: 10px 0;
+  font-size: 1rem;
+  color: #333;
+}
+
+.buy-button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #1e5631;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.buy-button:hover {
+  background-color: #174528;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #1f2937;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: white;
+  font-size: 1.5rem;
+}
+
+.back-home {
+  color: #10b981;
+  text-decoration: none;
+}
