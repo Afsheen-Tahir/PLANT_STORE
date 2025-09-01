@@ -13,7 +13,7 @@ def Home(request):
 def Gallery(request):
     
     plants = Plant.objects.all()
-    print(plants)  # Will show in PowerShell
+    
     return render(request, 'Gallery/index.html', {'data': plants})
 
 def Aboutus(request):
